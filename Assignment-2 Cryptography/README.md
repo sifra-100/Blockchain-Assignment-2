@@ -34,7 +34,7 @@ The application allows users to generate SHA-256 hashes, create digital signatur
 ## Project Structure
 
 ```text
-cryptography- Assignment-2/
+Assignment-2 Cryptography /
 │
 ├── Assignment 2 Screenshot/
 │   ├── Screenshot 2026-12-18 124911.png
